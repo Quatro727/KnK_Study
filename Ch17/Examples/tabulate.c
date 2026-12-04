@@ -1,6 +1,9 @@
-#include <stdio.h>
-#include <math.h>
+/* Tabulate values of trignometric functions */
 
+#include <math.h>
+#include <stdio.h>
+
+//function prototype
 void tabulate(double (*f)(double), double first, double last, double incr);
 
 int main(void){
@@ -31,6 +34,7 @@ int main(void){
     return 0;
 }
 
+//function defintion
 void tabulate(double (*f)(double), double first, double last, double incr){
     double x;
     int i, num_intervals;
